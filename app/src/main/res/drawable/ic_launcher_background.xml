@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Deep Cyber Space Dark Background with subtle Gradient -->
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#02040A"
+                    android:offset="0.0" />
+                <item
+                    android:color="#0B132B"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Diagonal Cross Guide Lines (Futuristic Grid HUD Feel) -->
+    <path
+        android:pathData="M 0 0 L 108 108 M 108 0 L 0 108"
+        android:strokeColor="#0AFFFFFF"
+        android:strokeWidth="0.5" />
+
+    <!-- Concentration Guides / Dynamic Target Grids -->
+    <path
+        android:pathData="M 9 9 L 99 9 L 99 99 L 9 99 Z"
+        android:strokeColor="#0E1E3D"
+        android:strokeWidth="0.5" />
+    <path
+        android:pathData="M 27 27 L 81 27 L 81 81 L 27 81 Z"
+        android:strokeColor="#0E1E3D"
+        android:strokeWidth="0.5" />
+
+    <!-- Futuristic cross hair indicators -->
+    <path
+        android:pathData="M 12,0L12,108 M 24,0L24,108 M 36,0L36,108 M 48,0L48,108 M 60,0L60,108 M 72,0L72,108 M 84,0L84,108 M 96,0L96,108"
+        android:strokeColor="#05FFFFFF"
+        android:strokeWidth="0.3" />
+    <path
+        android:pathData="M 0,12L108,12 M 0,24L108,24 M 0,36L108,36 M 0,48L108,48 M 0,60L108,60 M 0,72L108,72 M 0,84L108,84 M 0,96L108,96"
+        android:strokeColor="#05FFFFFF"
+        android:strokeWidth="0.3" />
+
+</vector>
